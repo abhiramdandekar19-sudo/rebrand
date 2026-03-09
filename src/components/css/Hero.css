@@ -1,0 +1,69 @@
+@font-face {
+  font-family: 'Satoshi', sans-serif;
+  /* The '../' goes up one level out of the css folder, then into the fonts folder */
+  src: url('../assets/fonts/Satoshi-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+/* Colors */
+  --background-color:#ff0a54;
+/* Fonts */
+  font-family: 'Satoshi', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Satoshi', sans-serif;
+}
+
+
+.hero {
+    background-color: var(--background-color);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    text-align: center
+}
+
+.head-h1 {
+  font-family: 'Satoshi', sans-serif;
+  font-weight: black;
+  font-size: 28vw;
+  text-align: center;
+    color: #f6e9dc;  
+    letter-spacing: -0.1em;
+    object-position: top;
+    object-fit: cover;
+    line-height: 0.8;
+    display: inline-block;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    position: relative;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.ticker {
+    position: relative;
+    top: 0;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.5rem;
+    z-index: 2;
+    color: black;
+}
